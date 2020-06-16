@@ -9,4 +9,7 @@ Wiki Parse: Parse a wiki page by utilizing certain libraries and their functions
 
 Numpy: Create an array of size 20 using floats, reshape, and replace max values with Zeros.
 
+IMG's URL:
+https://github.com/BotZeroG/demo/issues/1
+
 ![](https://github.com/BotZeroG/demo/issues/1)
