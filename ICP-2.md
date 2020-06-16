@@ -12,4 +12,7 @@ Numpy: Create an array of size 20 using floats, reshape, and replace max values 
 IMG's URL:
 https://github.com/BotZeroG/demo/issues/1
 
+Video URL:
+https://www.youtube.com/watch?v=lV5NP1arjOw
+
 ![](https://github.com/BotZeroG/demo/issues/1)
