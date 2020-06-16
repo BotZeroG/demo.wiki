@@ -8,3 +8,5 @@ Employee Class: Create employee class, implement employee counter, initialize em
 Wiki Parse: Parse a wiki page by utilizing certain libraries and their functions. Find all links and iterate "href" using get.
 
 Numpy: Create an array of size 20 using floats, reshape, and replace max values with Zeros.
+
+![](https://github.com/BotZeroG/demo/issues/1)
