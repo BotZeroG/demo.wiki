@@ -7,6 +7,6 @@ Implement Naive Bayes using GaussianNB and Linear SVM.
 
 Comments: Waited in breakout meeting until 1:20 pm and TA never appeared to grade work.
 
-IMGs:
+IMGs: https://github.com/BotZeroG/demo/issues/2
 
 Youtube URL:
