@@ -9,4 +9,4 @@ Comments: Waited in breakout meeting until 1:20 pm and TA never appeared to grad
 
 IMGs: https://github.com/BotZeroG/demo/issues/2
 
-Youtube URL:
+Youtube URL: https://www.youtube.com/watch?v=IALofXkERok
