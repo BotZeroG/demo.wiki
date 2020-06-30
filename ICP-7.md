@@ -7,5 +7,7 @@ Task: In this lesson we will focuson text processing like unigram, bigram, trigr
 Comments: moderately difficult
 
 IMGs: https://github.com/BotZeroG/demo/issues/5
+
 Youtube URL: https://youtu.be/lNpent78Vx0
+
 Code: https://github.com/BotZeroG/demo/tree/master/ICP7
