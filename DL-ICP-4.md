@@ -8,4 +8,4 @@ Codes: https://github.com/BotZeroG/demo/tree/master/DL%20ICP%204
 
 IMG's URL: https://github.com/BotZeroG/demo/issues/9
 
-Video URL: 
+Video URL: https://www.youtube.com/watch?v=cxZMV5-E2pM
