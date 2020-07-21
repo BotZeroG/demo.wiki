@@ -8,7 +8,7 @@ Codes: https://github.com/BotZeroG/demo/tree/master/DL%20ICP%205
 
 IMG's URL: https://github.com/BotZeroG/demo/issues/10
 
-Video URL: 
+Video URL: https://www.youtube.com/watch?v=BZkLD_YrMWs
 
 **ALL TASKS WERE COMPLETED INCLUDING THE BONUS**
 
